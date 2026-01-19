@@ -1,0 +1,7 @@
+create structure
+install required project package
+    bootstrap
+    react-bootstrap
+    react-hot-toast
+    axios
+    react-router-dom
